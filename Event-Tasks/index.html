@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Tasks</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Exteranl  Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <h1>JavaScript Event Tasks</h1>
+    <!-- =========== Show or Hide List ===========  -->
+
+    <div class="container">
+        <h2>My Favorite Food</h2>
+        <div id="list">
+            <button onclick="showList()">Show Food list</button>
+        </div>
+    </div>
+
+    <script>
+        function showList() {
+            var list = `
+                <ul>
+                    <li>Biryani</li>
+                    <li>Pasta</li>
+                    <li>Pizza</li>
+                    <li>Chicken Tikka</li>
+                    <li>Fries</li>
+                </ul>
+
+                <button class="remove-btn" onclick="removeList()">Remove Food List</button>
+            `;
+
+            document.getElementById("list").innerHTML = list;
+        }
+
+        function removeList() {
+            var list = `
+                <button onclick="showList()">Show Food list</button>
+            `;
+            document.getElementById("list").innerHTML = list;
+        }
+    </script>
+
+
+    <!-- =========== Copy Text to Clipboard =========== -->
+    <div class="copy-container">
+        <h2>Benefits of Reading Books</h2>
+        <p>
+            <strong>1. Improves Knowledge</strong><br>
+            <span>Reading books helps you gain new information and ideas. Every book, whether it’s a novel, biography, or educational text, adds something valuable to your knowledge and broadens your perspective.
+            </span>
+        </p>
+
+        <p id="secPara">
+            <span class="div">
+                <strong>2. Reduces Stress</strong>
+                <i class="fa-solid fa-copy" onclick="copyText()"></i>
+            </span><br>
+            <span>Books are a great way to relax your mind. Getting lost in a story or learning something new distracts you from worries and helps reduce daily stress.
+            </span>
+        </p>
+
+        <p>
+            <strong>3. Boosts Imagination</strong><br>
+            <span>When you read, your brain creates pictures of the story in your mind. This strengthens your imagination and creativity, making you better at thinking outside the box.
+            </span>
+        </p>
+    </div>
+
+    <!-- JS External File -->
+    <script src="./index.js"></script>
+</body>
+</html>

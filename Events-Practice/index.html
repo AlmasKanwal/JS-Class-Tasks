@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- ================= OnClick Event ================= -->
+
+    <!-- Read More Para or Less Para -->
+    <p id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, neque. Dolorum, quia? Modi
+        perspiciatis nostrum accusamus. Tempora rem deserunt optio accusamus cumque, eius, laudantium asperiores dolores
+        repudiandae maiores accusantium doloribus ducimus aliquid eligendi neque qui iusto beatae. Suscipit inventore
+        fuga impedit quasi exercitationem ex, quaerat tempora omnis molestias et mollitia.
+        <strong><a href="JavaScript:void(0);" onclick="readMore()">Read More...</a></strong>
+    </p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut minima debitis autem id ipsam ipsum animi
+        necessitatibus et illo doloremque, in fuga est non maiores vero culpa numquam. Culpa ad inventore tenetur, rem
+        non beatae eos officia quibusdam magni dolorem deserunt aliquam quaerat. Ipsum aperiam incidunt commodi
+        consequatur! Expedita mollitia porro id, eaque necessitatibus ut repellat possimus accusantium quis nulla
+        aliquid praesentium laborum corrupti fuga quo incidunt beatae suscipit minima esse, similique eum numquam?
+        Impedit, laborum, quis non dolore exercitationem neque dolores ab quia voluptate ducimus dolor esse reiciendis
+        adipisci accusamus atque. Rerum non odio facilis, voluptas, sapiente eligendi ab consequatur veritatis atque
+        dolores quidem perferendis debitis architecto, eos iste tenetur illum quae mollitia optio voluptatum unde hic?
+        Optio provident laudantium perferendis nulla non, amet porro nemo. Quibusdam optio amet sint aliquam labore enim
+        facilis fugit id impedit tempora voluptates ex delectus, placeat repudiandae soluta aliquid dicta quasi
+        distinctio numquam quam adipisci? Fuga voluptates non quia quas! Minus hic aliquam cumque molestias nobis
+        perspiciatis ad at id, et temporibus tempore ipsam nam itaque esse impedit enim necessitatibus dolores
+        laudantium! Perspiciatis magnam doloremque quis fugiat rem aut provident, asperiores id tempore exercitationem
+        architecto ipsam ad maxime ratione. Amet vel ad necessitatibus tempora suscipit reiciendis quibusdam, fuga ullam
+        mollitia eveniet nam iste totam dolore sint recusandae autem assumenda illum. Doloremque ex quae, voluptas
+        voluptatum aperiam, ducimus alias animi hic eius harum possimus aliquam nihil tenetur mollitia blanditiis nam
+        omnis! Quos, nemo aliquam? Autem quae necessitatibus libero beatae modi deserunt voluptatum in veniam dicta
+        molestiae, sed quibusdam rem tempora aperiam reprehenderit doloribus neque provident iusto voluptas qui ducimus.
+        Voluptate, incidunt temporibus amet quisquam quam veritatis quo. Ipsa quos magnam iste architecto enim
+        asperiores in pariatur dolorem. Ducimus deleniti dolor similique sint inventore amet temporibus, maiores id.
+        Molestias ad, ratione aspernatur nostrum deserunt dicta, ullam accusamus consequuntur quae excepturi eum non.
+        Vel laudantium exercitationem earum modi praesentium rerum quas maiores fugit accusamus magni pariatur libero
+        ut, commodi quo eum, facilis ullam, quam voluptatem vero placeat ipsa odit tempore. Tempora itaque, ut iure
+        nobis sint quod nemo ab minus nihil. Esse minima cupiditate aperiam alias! Eaque, soluta tempora sit aut quasi
+        nobis corporis, aliquam voluptatibus dicta, excepturi rem similique iusto consequatur! Eaque architecto aperiam
+        inventore debitis sunt excepturi eveniet harum, laboriosam nam sint magnam mollitia voluptate doloremque tempore
+        nisi fugiat similique nostrum! Incidunt labore enim explicabo odit reprehenderit sapiente sunt provident, et,
+        saepe delectus quisquam aspernatur error ab possimus maxime dolores, numquam fugit? Amet voluptate repudiandae
+        quidem ullam maxime rem velit! Accusantium consectetur quia cumque optio? Dolorum voluptatibus ipsam similique!
+        Laboriosam dolor quidem quos? Consequatur deserunt voluptatum assumenda totam, voluptates doloremque quasi
+        minima obcaecati voluptatibus unde corporis dolorem accusantium dolore distinctio repellendus quia inventore
+        necessitatibus eligendi corrupti itaque maxime neque commodi praesentium! Vitae cupiditate ullam ab ducimus
+        placeat molestiae dolorem dicta, tenetur quos similique labore praesentium sit magni est porro eius hic, officia
+        non quaerat et iusto? Perspiciatis numquam iusto earum nam at, natus fuga porro aperiam delectus assumenda
+        dolore tenetur quibusdam velit dolores. Excepturi?</p>
+
+
+    <!-- Links -->
+    <a href="JavaScript:void(0)" onclick="popup()">onClick Event on Links</a>
+
+    <br><br>
+    <hr><br>
+
+    <!-- Button -->
+    <button onclick="greetUser()">Click me</button>
+
+    <br><br>
+    <hr><br>
+
+    <!-- ================= Mouse Event ================= -->
+
+    <!-- Images -->
+    <img width="400px" src="./Front.jpg" onmouseover="src='./Back.jpg'" onmouseout="src='./Front.jpg'" alt="Picture">
+
+    <br><br>
+    <hr><br>
+
+    <!-- Tags / Elements -->
+    <h1 style="background-color:green; color: white;" onmouseenter="style='background-color:blue; color: white;'"
+        onmouseout="style='background-color:green; color: white;'">Mouseover or Mouseout</h1>
+
+    <br><br>
+    <hr><br>
+
+    <!-- ================= Fields Event ================= -->
+
+    <input type="text" value="Almas" placeholder="Enter your name"
+        onfocus="this.style.backgroundColor='red'; this.style.color='white';"
+        onblur="this.style.backgroundColor='brown'; this.style.color='white';">
+
+    <br><br>
+    <hr><br>
+
+    <!-- ================= onSubmit Event / Reading field values ================= -->
+
+    <form onsubmit="emailSub()">
+        Email:
+        <input type="email" id="email">
+        <input type="submit" value="Submit">
+    </form>
+
+    <br><br>
+    <hr><br>
+
+    <!-- Setting field values -->
+    <form>
+        ZIP:<br>
+        <input type="text" id="zip" onblur="fillCity();"><br>
+        City:<br>
+        <input type="text" id="city">
+    </form>
+
+    <br><br>
+    <hr><br>
+
+    <!-- 1) Reading Values -->
+    <form id="contactForm">
+        Name: <input id="username" type="text" placeholder="Enter your name"> <br><br>
+        Email: <input id="email" type="email" placeholder="Enter your email"> <br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <br><br>
+    <hr><br>
+
+    <!-- ///////////// Reading and setting paragraph text  -->
+
+    <div class="container">
+        <h2>My Favorite Food</h2>
+        <div id="list">
+            <button onclick="showList()">Show Food list</button>
+        </div>
+    </div>
+
+
+    <!-- =========== Copy Text =========== -->
+    <div class="copy-container">
+        <h2>Benefits of Reading Books</h2>
+        <p>
+            <strong>1. Improves Knowledge</strong><br>
+            <span>Reading books helps you gain new information and ideas. Every book, whether it’s a novel, biography, or educational text, adds something valuable to your knowledge and broadens your perspective.
+            </span>
+        </p>
+
+        <p id="secPara">
+            <span class="div">
+                <strong>2. Reduces Stress</strong>
+                <i class="fa-solid fa-copy" onclick="copyText()"></i>
+            </span><br>
+            <span>Books are a great way to relax your mind. Getting lost in a story or learning something new distracts you from worries and helps reduce daily stress.
+            </span>
+        </p>
+
+        <p>
+            <strong>3. Boosts Imagination</strong><br>
+            <span>When you read, your brain creates pictures of the story in your mind. This strengthens your imagination and creativity, making you better at thinking outside the box.
+            </span>
+        </p>
+    </div>
+
+    <script>
+        function copyText() {
+            var copy = document.getElementById("secPara");
+            navigator.clipboard.writeText(copy.innerText);
+            alert("Text copied to clipboard!");
+        }
+    </script>
+
+
+<!-- ////////////// Manipulating images and text -->
+ <img class="flower" id="flower" onmouseover="makeBig()" src="https://media.istockphoto.com/id/1394440950/photo/natural-view-cosmos-filed-and-sunset-on-garden-background.webp?b=1&s=612x612&w=0&k=20&c=o3n-h2j4aBnaDqKeY-876cTRm1DLOsZcCjcfDZf_9TQ=" alt=" Pink Flowers">
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
